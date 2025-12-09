@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react'
 import './App.css'
 
-const API_BASE = '/api/todos'
+// 환경변수에서 API URL 가져오기 (없으면 프록시 경로 사용)
+const API_BASE = import.meta.env.VITE_API_URL || '/api/todos'
 
 function App() {
   const [todos, setTodos] = useState([])
